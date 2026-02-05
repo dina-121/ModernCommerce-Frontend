@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE - Luxury E-commerce</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">LUXE</a>
+            <div class="nav-actions">
+                <button class="nav-btn">
+                    <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <a href="cart.html" class="nav-btn">
+                    <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-container">
+        <div class="content-wrapper">
+            <!-- Sidebar Filters -->
+            <aside class="sidebar">
+                <div class="filter-section">
+                    <!-- Category Filter -->
+                    <div class="filter-group">
+                        <h3 class="filter-title">Category</h3>
+                        <div class="filter-options" id="category-filters">
+                            <label class="checkbox-label">
+                                <input type="checkbox" value="Accessories" class="category-filter">
+                                <span>Accessories</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" value="Bags" class="category-filter">
+                                <span>Bags</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" value="Footwear" class="category-filter">
+                                <span>Footwear</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" value="Electronics" class="category-filter">
+                                <span>Electronics</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" value="Fragrance" class="category-filter">
+                                <span>Fragrance</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Price Range Filter -->
+                    <div class="filter-group">
+                        <h3 class="filter-title">Price Range</h3>
+                        <input type="range" min="0" max="600" value="600" class="price-slider" id="price-range">
+                        <div class="price-values">
+                            <span>$0</span>
+                            <span id="max-price">$600</span>
+                        </div>
+                    </div>
+
+                    <!-- Color Filter -->
+                    <div class="filter-group">
+                        <h3 class="filter-title">Color</h3>
+                        <div class="filter-options" id="color-filters">
+                            <label class="checkbox-label">
+                                <input type="checkbox" value="Black" class="color-filter">
+                                <span>Black</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" value="White" class="color-filter">
+                                <span>White</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" value="Brown" class="color-filter">
+                                <span>Brown</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" value="Silver" class="color-filter">
+                                <span>Silver</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" value="Gold" class="color-filter">
+                                <span>Gold</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" value="Multicolor" class="color-filter">
+                                <span>Multicolor</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Product Grid -->
+            <main class="product-main">
+                <div class="product-header">
+                    <h2 class="page-title">All Products</h2>
+                    <p class="product-count"><span id="product-count">8</span> products found</p>
+                </div>
+
+                <div class="product-grid" id="product-grid">
+                    <!-- Products will be dynamically loaded here -->
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

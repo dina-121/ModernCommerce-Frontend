@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - LUXE</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">LUXE</a>
+            <div class="nav-actions">
+                <button class="nav-btn">
+                    <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <a href="cart.html" class="nav-btn">
+                    <svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-container">
+        <div class="cart-container">
+            <h1 class="page-heading">Shopping Cart</h1>
+
+            <!-- Empty Cart Message -->
+            <div id="empty-cart" class="empty-cart" style="display: none;">
+                <h2 class="empty-title">Your cart is empty</h2>
+                <p class="empty-text">Add some products to get started</p>
+                <a href="index.html" class="btn btn-primary">Continue Shopping</a>
+            </div>
+
+            <!-- Cart Content -->
+            <div id="cart-content" class="cart-content">
+                <div class="cart-items">
+                    <div id="cart-items-list">
+                        <!-- Cart items will be dynamically loaded here -->
+                    </div>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="order-summary-wrapper">
+                    <div class="order-summary">
+                        <h2 class="summary-title">Order Summary</h2>
+
+                        <div class="summary-details">
+                            <div class="summary-row">
+                                <span class="summary-label">Subtotal</span>
+                                <span class="summary-value" id="subtotal">$0.00</span>
+                            </div>
+                            <div class="summary-row">
+                                <span class="summary-label">Shipping</span>
+                                <span class="summary-value" id="shipping">$0.00</span>
+                            </div>
+                            <div class="summary-total">
+                                <span class="total-label">Total</span>
+                                <span class="total-value" id="total">$0.00</span>
+                            </div>
+                        </div>
+
+                        <div class="coupon-section">
+                            <label class="coupon-label">Coupon Code</label>
+                            <div class="coupon-input-group">
+                                <input type="text" placeholder="Enter code" class="coupon-input">
+                                <button class="btn btn-outline">Apply</button>
+                            </div>
+                        </div>
+
+                        <a href="checkout.html" class="btn btn-primary btn-block">Proceed to Checkout</a>
+                        <a href="index.html" class="btn btn-ghost btn-block">Continue Shopping</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
